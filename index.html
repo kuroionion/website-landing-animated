@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animated Landing Page</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1 class="fade-in">Welcome to <span class="accent">YourBrand</span></h1>
+      <p class="fade-in-delay">Modern, smooth, and responsive landing page.</p>
+      <a href="#contact" class="btn fade-in-delay2">Get Started</a>
+    </div>
+  </header>
+
+  <section class="features container">
+    <h2>Why Choose Us</h2>
+    <div class="grid">
+      <div class="card slide-up"><h3>⚡ Fast</h3><p>Optimized for performance.</p></div>
+      <div class="card slide-up"><h3>🎨 Stylish</h3><p>Modern aesthetic and clean design.</p></div>
+      <div class="card slide-up"><h3>🔒 Secure</h3><p>Best practices baked in.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact container">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="status"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> YourBrand. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
